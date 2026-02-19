@@ -1,0 +1,63 @@
+<WELayout>
+  <children>
+    <!-- platform_1: 20.091 0.112 7 -->
+    <self itemName="Platform1">
+      <transform alignment="Center" arrayAxisOrder="XYZ">
+        <offsetPosition x="20.091" y="0.012" z="7" />
+        <offsetRotation x="0" y="90" z="0" />
+        <scale x="1" y="1" z="1" />
+        <mustDraw>1</mustDraw>
+      </transform>
+      <layoutMesh>
+        <layout>TramPlatformDual</layout>
+      </layoutMesh>
+      <variable key="platform#" value="1" />
+    </self>
+  </children>
+
+  <children>
+    <!-- platform_2: 27.877 0.112 7 -->
+    <self itemName="Platform2">
+      <transform alignment="Center" arrayAxisOrder="XYZ">
+        <offsetPosition x="27.877" y="0.012" z="7" />
+        <offsetRotation x="0" y="90" z="0" />
+        <scale x="1" y="1" z="1" />
+        <mustDraw>1</mustDraw>
+      </transform>
+      <layoutMesh>
+        <layout>TramPlatformDual</layout>
+      </layoutMesh>
+      <variable key="platform#" value="2" />
+    </self>
+  </children>
+    
+  <children>
+    <!-- platform_3: -6 12.212 -15.046 -->
+    <self itemName="Platform3">
+        <transform alignment="Center" arrayAxisOrder="XYZ">
+          <offsetPosition x="-6" y="12.112" z="-15.046" />
+          <scale x="1" y="1" z="1" />
+          <mustDraw>1</mustDraw>
+        </transform>
+        <layoutMesh>
+          <layout>TramPlatformDual</layout>
+        </layoutMesh>
+        <variable key="platform#" value="3" />
+    </self>
+  </children>
+
+  <children>
+    <!-- platform_4: -6 12.212 -24.622 -->
+    <self itemName="Platform4">
+        <transform alignment="Center" arrayAxisOrder="XYZ">
+          <offsetPosition x="-6" y="12.112" z="-24.622" />
+          <scale x="1" y="1" z="1" />
+          <mustDraw>1</mustDraw>
+        </transform>
+        <layoutMesh>
+          <layout>TramPlatformDual</layout>
+        </layoutMesh>
+        <variable key="platform#" value="4" />
+    </self>
+  </children>
+</WELayout>

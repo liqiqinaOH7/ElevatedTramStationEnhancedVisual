@@ -1,0 +1,44 @@
+<Publish>
+  <ModId Value="" />
+  <DisplayName Value="ElevatedTramStationEnhancedVisuals" />
+  <ShortDescription Value="Automatically adds tram line information and visuals to the Elevated Tram Station." />
+  <LongDescription>
+# Elevated Tram Station Enhanced Visuals
+
+Automatically adds tram line information and visuals to the Elevated Tram Station after installing this mod. This mod leverages Write Everywhere to display dynamic information without manual placement.
+
+## Features
+- **Station Names**: Automatically displays the station name on the platform.
+- **Line Indicators**: Displays active tram lines stopping at the station with their specific line colors and numbers.
+- **Visual Enhancements**: Adds decorative elements like station signs and tram icons.
+
+## How it works
+Just install the mod. The visuals will appear automatically on the supported Elevated Tram Station asset.
+
+## Dependencies
+- **Write Everywhere**: Required for the text and layout rendering.
+
+### Credits
+Based on the **Station Entrance Visuals** mod structure. 
+Special thanks to:
+- **Klyte45** for Write Everywhere.
+- **rodrigmatrix** for Station Entrance Visuals (ID 95823).
+  </LongDescription>
+  <Thumbnail Value="Properties/Thumbnail.png" />
+  <Screenshot Value="ParadoxRes/Thumbnail.png" />
+  <Screenshot Value="ParadoxRes/01.png" />
+  <Screenshot Value="ParadoxRes/02.png" />
+  <Screenshot Value="ParadoxRes/03.png" />
+  <Screenshot Value="ParadoxRes/04.png" />
+  <Screenshot Value="ParadoxRes/05.png" />
+  <Tag Value="Code Mod" />
+  <ForumLink Value="https://forum.paradoxplaza.com/forum/threads/elevatedtramstationwithparkinglot.1902965/" />
+  <ModVersion Value="1.0.0" />
+  <GameVersion Value="1.*" />
+  <Dependency Id="92908" />
+  <Dependency Id="133664" />
+  <ChangeLog>
+# v1.0
+ - Initial release with dynamic line icons and station naming.
+  </ChangeLog>
+</Publish>

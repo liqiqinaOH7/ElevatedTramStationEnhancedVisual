@@ -1,0 +1,65 @@
+<WELayout>
+  <children>
+    <!-- platform_1: -9.242 12.212 0 -->
+    <self itemName="Platform1">
+      <transform alignment="Center" arrayAxisOrder="XYZ">
+        <offsetPosition x="-9.242" y="12.112" z="0" />
+        <offsetRotation x="0" y="90" z="0" />
+        <scale x="1" y="1" z="1" />
+        <mustDraw>1</mustDraw>
+      </transform>
+      <layoutMesh>
+        <layout>TramPlatformDual</layout>
+      </layoutMesh>
+      <variable key="platform#" value="1" />
+    </self>
+  </children>
+
+  <children>
+    <!-- platform_2: -4.621 12.212 0 -->
+    <self itemName="Platform2">
+      <transform alignment="Center" arrayAxisOrder="XYZ">
+        <offsetPosition x="-4.621" y="12.112" z="0" />
+        <offsetRotation x="0" y="90" z="0" />
+        <scale x="1" y="1" z="1" />
+        <mustDraw>1</mustDraw>
+      </transform>
+      <layoutMesh>
+        <layout>TramPlatformDual</layout>
+      </layoutMesh>
+      <variable key="platform#" value="2" />
+    </self>
+  </children>
+    
+  <children>
+    <!-- platform_3: 4.643 12.212 0 -->
+    <self itemName="Platform3">
+        <transform alignment="Center" arrayAxisOrder="XYZ">
+          <offsetRotation x="0" y="90" z="0" />
+          <offsetPosition x="4.643" y="12.112" z="0" />
+          <scale x="1" y="1" z="1" />
+          <mustDraw>1</mustDraw>
+        </transform>
+        <layoutMesh>
+          <layout>TramPlatformDual</layout>
+        </layoutMesh>
+        <variable key="platform#" value="3" />
+    </self>
+  </children>
+
+  <children>
+    <!-- platform_4: 9.104 12.212 0 -->
+    <self itemName="Platform4">               
+        <transform alignment="Center" arrayAxisOrder="XYZ">
+          <offsetRotation x="0" y="90" z="0" />   
+          <offsetPosition x="9.104" y="12.112" z="0" />
+          <scale x="1" y="1" z="1" />
+          <mustDraw>1</mustDraw>
+        </transform>
+        <layoutMesh>
+          <layout>TramPlatformDual</layout>
+        </layoutMesh>
+        <variable key="platform#" value="4" />
+    </self>
+  </children>
+</WELayout>

@@ -1,0 +1,66 @@
+unity 坐标 x,y,z
+
+1. ElevatedTramStationWithParkingLot
+platform_1: -2.374 12.112 0
+platform_2: 5.770 12.112 0
+
+2. ElevatedTramStationWithParkingLot(Horizontal)
+platform_1: 0 12.112 8.076
+platform_2: 0 12.112 -2.634
+
+3. ElevatedTramStationWithParkingLot_DoubleIsland_ppdclr
+platform_1: -9.242 12.212 0
+platform_2: -4.621 12.212 0
+platform_3: 4.643 12.212 0
+platform_4: 9.104 12.212 0
+
+4. ElevatedTramStationWithParkingLot_ParallelExchange_Spain
+platform_1: 0 12.212 12.524
+platform_2: 0 12.212 3.530
+platform_3: 0 12.212 -1.182
+platform_4: 0 12.212 -10.462
+
+5. ElevatedTramStationWithParkingLot_RoadSide
+platform_1: 0 0.112 -14.945
+platform_2: 0 0.112 -18.995
+
+6. ElevatedTramStationWithParkingLot_T_Exchange
+platform_1: 20.091 0.112 7
+platform_2: 27.877 0.112 7
+platform_3: -6 12.212 -15.046
+platform_4: -6 12.212 -24.622
+
+7. ElevatedTramStationWithParkingLot_X_underground
+platform_1: 0 0.112 -23.625
+platform_2: 0 0.112 -16.077
+platform_3: 17.741 12.212 0
+platform_4: 22.205 12.212 0
+
+8. ElevatedTramStationWithParkingLot_two_elevated
+platform_1: -5 22.212 -15.377
+platform_2: -5 22.212 -24.325
+platform_3: 17.741 12.212 0
+platform_4: 21.766 12.212 0
+
+接下来要做的：
+1. y坐标重新定位，一共只有3种数值，之前的可能是加了3或者5：0.112  12.212  22.212
+2. 重写TramPlatformDetails和TramPlatformDual，按照RoadSide的xml来修改每个组件的位置。但需要保留<condition formulae="&amp;ElevatedTramStationEnhancedVisual.Formulas.LinesUtils;WillShowNthLine" />等等有关线路的判定和函数等
+3. 识别platform的朝向，例如Roadside中两个站台的x和y坐标相等，则朝向是z，因此有z的offset加减0.065.再例如MyCustomAssetVisuals\MyCustomAssetVisuals\Resources\weLayouts\prefabLayouts\ElevatedTramStationWithParkingLot.wedefault.xml中y和z坐标相等，因此朝向是x，所以这时站牌两面的offset的0.065应该加在x方向上。
+
+接下来需要修改的：
+1. 在TramPlatformDetails里，对于offset=-0.065的side，底下爱的子原件的offsetPosition也应该是-0.001或者-0.002等等。
+2. y坐标重新定位，所有站牌的y坐标在原来的基础上减0.08（即0.032 12.132 22.132）
+
+接下来需要修改的：
+1. 红色字体改为白色字体
+2. 所有的发光强度改为1
+3. offset的绝对值的0.065改成0.068
+4. TramPlatformDetails里我没有看到tramgenericwhite，导致我在游戏里看不到那个tram图标
+5. 另外，当我添加线路后也没有看到linebgpentagon，以及写在这个五边形上的表示线路是几号线的数字。你需要完成这个功能
+
+接下来需要修改的：
+
+1. y坐标重新定位，所有站牌的y坐标在原来的基础上减0.03（即0.032->0.002 12.132->12.102 22.132->22.102）
+4. TramPlatformDetails里我没有看到tramgenericwhite，导致我在游戏里看不到那个tram图标
+5. 另外，当我添加线路后也没有看到linebgpentagon，以及写在这个五边形上的表示线路是几号线的数字。你需要完成这个功能
+4. roadside加入原版

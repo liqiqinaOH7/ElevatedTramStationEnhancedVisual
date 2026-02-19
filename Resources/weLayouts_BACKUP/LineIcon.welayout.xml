@@ -1,0 +1,34 @@
+<WELayout>
+  <self itemName="BG">
+    <transform pivot="MiddleRight" alignment="Left" useFormulaeToCheckIfDraw="true" arrayAxisOrder="XYZ">
+      <offsetPosition x="0" y="0" z="0" />
+      <scale x="0.15" y="0.15" z="1" />
+      <mustDraw>1</mustDraw>
+    </transform>
+    <imageMesh atlas="ElevatedTramStationEnhancedVisual:TramStationAtlas">
+      <image formulae="&amp;ElevatedTramStationEnhancedVisual.Formulas.DisplaySettings;GetShapeIcon">LineBgSquare</image>
+    </imageMesh>
+    <defaultStyle>
+      <color>FFFFFFFF</color>
+      <emissiveColor formulae="&amp;ElevatedTramStationEnhancedVisual.Formulas.LinesUtils;GetLineData.Color">FFFFFFFF</emissiveColor>
+      <emissiveIntensity>3</emissiveIntensity>
+      <colorMask1 formulae="&amp;ElevatedTramStationEnhancedVisual.Formulas.LinesUtils;GetLineData.Color">FFFFFF</colorMask1>
+    </defaultStyle>
+  </self>
+  <children>
+    <self itemName="ID">
+      <transform alignment="Left" arrayAxisOrder="XYZ">
+        <scale x="0.11" y="0.11" z="1" />
+        <mustDraw>1</mustDraw>
+      </transform>
+      <textMesh fontName="Regular" maxWidthMeters="0.13">
+        <text formulae="&amp;ElevatedTramStationEnhancedVisual.Formulas.LinesUtils;GetLineData.GetDisplayName">123</text>
+      </textMesh>
+      <defaultStyle>
+        <color>FFFFFFFF</color>
+        <emissiveColor formulae="&amp;ElevatedTramStationEnhancedVisual.Formulas.LinesUtils;GetLineData.Color">FFFFFFFF</emissiveColor>
+        <emissiveIntensity>10</emissiveIntensity>
+      </defaultStyle>
+    </self>
+  </children>
+</WELayout>

@@ -1,0 +1,175 @@
+<WELayout Type="Layout">
+  <!-- Root Container (Invisible Anchor) -->
+  <self itemName="RootAnchor">
+    <transform alignment="Center" arrayAxisOrder="XYZ">
+      <offsetPosition x="0" y="0" z="0" />
+      <scale x="1" y="1" z="1" />
+    </transform>
+  </self>
+
+  <!-- Side 1: Back (Rotated 180) -->
+  <children>
+    <self itemName="Side1_Back">
+      <transform alignment="Center" arrayAxisOrder="XYZ">
+        <offsetPosition x="0" y="1.5" z="-0.065" />
+        <offsetRotation x="0" y="180" z="0" />
+        <scale x="0.55" y="1.1" z="1" />
+      </transform>
+      <imageMesh atlas="ElevatedTramStationEnhancedVisual:TramStationAtlas">
+        <image>StationSign</image>
+      </imageMesh>
+      <defaultStyle>
+        <color>FFFFFFFF</color>
+        <emissiveColor>FFFFFFFF</emissiveColor>
+      </defaultStyle>
+    </self>
+    <!-- Child of Side 1: StationName -->
+    <children>
+      <self itemName="StationName">
+        <transform alignment="Center" arrayAxisOrder="XYZ">
+          <offsetPosition x="0" y="0.2" z="0.001" />
+          <scale x="0.1" y="0.1" z="1" />
+        </transform>
+        <textMesh fontName="">
+          <text formulae="&amp;ElevatedTramStationEnhancedVisual.Formulas.BuildingName;GetBuildingName">NEW TEXT</text>
+          <MaxWidthMeters>0</MaxWidthMeters>
+        </textMesh>
+        <defaultStyle>
+          <emissiveIntensity>9</emissiveIntensity>
+        </defaultStyle>
+      </self>
+    </children>
+    <!-- Child of Side 1: LineNumber -->
+    <children>
+      <self itemName="LineNumber">
+        <transform alignment="Center" arrayAxisOrder="XYZ">
+          <offsetPosition x="0.75" y="-0.36" z="0.002" />
+          <scale x="0.15" y="0.15" z="1" />
+        </transform>
+        <textMesh fontName="">
+          <text formulae="&amp;ElevatedTramStationEnhancedVisual.Formulas.LinesUtils;GetLineCount"></text>
+          <MaxWidthMeters>0</MaxWidthMeters>
+        </textMesh>
+        <defaultStyle>
+          <color>FF0D0DFF</color>
+          <emissiveIntensity>9</emissiveIntensity>
+        </defaultStyle>
+      </self>
+    </children>
+    <!-- Child of Side 1: TramSign -->
+    <children>
+        <self itemName="TramSign">
+        <transform alignment="Center" arrayAxisOrder="XYZ">
+            <offsetPosition x="-0.75" y="-0.36" z="0.001" />
+            <scale x="0.2" y="0.2" z="1" />
+        </transform>
+        <imageMesh atlas="ElevatedTramStationEnhancedVisual:TramStationAtlas">
+            <image>TramGenericWhite</image>
+        </imageMesh>
+        <defaultStyle>
+            <emissiveIntensity>9</emissiveIntensity>
+        </defaultStyle>
+        </self>
+    </children>
+    <!-- Child of Side 1: Pentagon -->
+    <children>
+        <self itemName="Pentagon">
+        <transform alignment="Center" arrayAxisOrder="XYZ">
+            <offsetPosition x="0.75" y="-0.36" z="0.001" />
+            <scale x="0.25" y="0.25" z="1" />
+        </transform>
+        <imageMesh atlas="ElevatedTramStationEnhancedVisual:TramStationAtlas">
+            <image>LineBgPentagon</image>
+        </imageMesh>
+        <defaultStyle>
+            <color>FF00F3FF</color>
+            <emissiveColor>FFFFFFFF</emissiveColor>
+            <emissiveIntensity>0</emissiveIntensity>
+        </defaultStyle>
+        </self>
+    </children>
+  </children>
+
+  <!-- Side 2: Front (Rotated 0) -->
+  <children>
+    <self itemName="Side2_Front">
+      <transform alignment="Center" arrayAxisOrder="XYZ">
+        <offsetPosition x="0" y="1.5" z="0.065" />
+        <offsetRotation x="0" y="0" z="0" />
+        <scale x="0.55" y="1.1" z="1" />
+      </transform>
+      <imageMesh atlas="ElevatedTramStationEnhancedVisual:TramStationAtlas">
+        <image>StationSign</image>
+      </imageMesh>
+      <defaultStyle>
+        <color>FFFFFFFF</color>
+        <emissiveColor>FFFFFFFF</emissiveColor>
+      </defaultStyle>
+    </self>
+    <!-- Child of Side 2: StationName -->
+    <children>
+      <self itemName="StationName">
+        <transform alignment="Center" arrayAxisOrder="XYZ">
+            <offsetPosition x="0" y="0.2" z="0.001" />
+            <scale x="0.1" y="0.1" z="1" />
+        </transform>
+        <textMesh fontName="">
+            <text formulae="&amp;ElevatedTramStationEnhancedVisual.Formulas.BuildingName;GetBuildingName">NEW TEXT</text>
+            <MaxWidthMeters>0</MaxWidthMeters>
+        </textMesh>
+        <defaultStyle>
+            <emissiveIntensity>9</emissiveIntensity>
+        </defaultStyle>
+      </self>
+    </children>
+    <!-- Child of Side 2: LineNumber -->
+    <children>
+      <self itemName="LineNumber">
+        <transform alignment="Center" arrayAxisOrder="XYZ">
+            <offsetPosition x="0.75" y="-0.36" z="0.002" />
+            <scale x="0.15" y="0.15" z="1" />
+        </transform>
+        <textMesh fontName="">
+            <text formulae="&amp;ElevatedTramStationEnhancedVisual.Formulas.LinesUtils;GetLineCount"></text>
+            <MaxWidthMeters>0</MaxWidthMeters>
+        </textMesh>
+        <defaultStyle>
+            <color>FF0D0DFF</color>
+            <emissiveIntensity>9</emissiveIntensity>
+        </defaultStyle>
+      </self>
+    </children>
+    <!-- Child of Side 2: TramSign -->
+    <children>
+        <self itemName="TramSign">
+        <transform alignment="Center" arrayAxisOrder="XYZ">
+            <offsetPosition x="-0.75" y="-0.36" z="0.001" />
+            <scale x="0.2" y="0.2" z="1" />
+        </transform>
+        <imageMesh atlas="ElevatedTramStationEnhancedVisual:TramStationAtlas">
+            <image>TramGenericWhite</image>
+        </imageMesh>
+        <defaultStyle>
+            <emissiveIntensity>9</emissiveIntensity>
+        </defaultStyle>
+        </self>
+    </children>
+    <!-- Child of Side 2: Pentagon -->
+    <children>
+        <self itemName="Pentagon">
+        <transform alignment="Center" arrayAxisOrder="XYZ">
+            <offsetPosition x="0.75" y="-0.36" z="0.001" />
+            <scale x="0.25" y="0.25" z="1" />
+        </transform>
+        <imageMesh atlas="ElevatedTramStationEnhancedVisual:TramStationAtlas">
+            <image>LineBgPentagon</image>
+        </imageMesh>
+        <defaultStyle>
+            <color>FF00F3FF</color>
+            <emissiveColor>FFFFFFFF</emissiveColor>
+            <emissiveIntensity>0</emissiveIntensity>
+        </defaultStyle>
+        </self>
+    </children>
+  </children>
+</WELayout>

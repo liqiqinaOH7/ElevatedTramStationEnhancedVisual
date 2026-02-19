@@ -1,0 +1,80 @@
+<WELayout>
+  <!-- 这是一个用于有轨电车站台的基础布局示例 -->
+  <children>
+    
+    <!-- 1. 站台编号 (例如 "Platform A") -->
+    <self itemName="Platform Number">
+      <transform alignment="Center" arrayAxisOrder="XYZ">
+        <offsetPosition x="0" y="0.2" z="0" />
+        <scale x="0.15" y="0.15" z="1" />
+        <mustDraw>1</mustDraw>
+      </transform>
+      <textMesh fontName="LineIconFont" maxWidthMeters="2.0">
+        <text formulae="&amp;ElevatedTramStationEnhancedVisual.Formulas.BuildingName;GetPlatformLocalizedName">Platform 1</text>
+      </textMesh>
+      <defaultStyle>
+        <color>FFFFFFFF</color>
+        <emissiveColor>FFFFFFFF</emissiveColor>
+        <emissiveIntensity>2</emissiveIntensity>
+      </defaultStyle>
+    </self>
+
+    <!-- 2. 车站名称 -->
+    <self itemName="Station Name">
+      <transform alignment="Center" arrayAxisOrder="XYZ">
+        <offsetPosition x="0" y="0" z="0" />
+        <scale x="0.25" y="0.25" z="1" />
+        <mustDraw>1</mustDraw>
+      </transform>
+      <textMesh fontName="LineIconFont" maxWidthMeters="3.0">
+        <text formulae="&amp;ElevatedTramStationEnhancedVisual.Formulas.BuildingName;GetMainBuildingName">Station Name</text>
+      </textMesh>
+      <defaultStyle>
+        <color>FFEEDDFF</color>
+        <emissiveColor>FFEEDDFF</emissiveColor>
+        <emissiveIntensity>3</emissiveIntensity>
+      </defaultStyle>
+    </self>
+
+    <!-- 3. 线路列表 (显示经过本站的电车线路) -->
+    <!-- 第一条线路 ($idx=0) -->
+    <self itemName="Line 1">
+        <transform alignment="Center" useFormulaeToCheckIfDraw="true" arrayAxisOrder="XYZ">
+            <offsetPosition x="-0.3" y="-0.35" z="0" /> <!-- 根据需要调整间距 -->
+            <scale x="1" y="1" z="1" />
+        </transform>
+        <layoutMesh>
+            <layout>LineIcon</layout>
+        </layoutMesh>
+        <variable key="$idx" value="0" />
+        <condition formulae="&amp;ElevatedTramStationEnhancedVisual.Formulas.LinesUtils;WillShowNthLine" />
+    </self>
+
+    <!-- 第二条线路 ($idx=1) -->
+    <self itemName="Line 2">
+        <transform alignment="Center" useFormulaeToCheckIfDraw="true" arrayAxisOrder="XYZ">
+            <offsetPosition x="0" y="-0.35" z="0" />
+            <scale x="1" y="1" z="1" />
+        </transform>
+        <layoutMesh>
+            <layout>LineIcon</layout>
+        </layoutMesh>
+        <variable key="$idx" value="1" />
+        <condition formulae="&amp;ElevatedTramStationEnhancedVisual.Formulas.LinesUtils;WillShowNthLine" />
+    </self>
+
+    <!-- 第三条线路 ($idx=2) -->
+    <self itemName="Line 3">
+        <transform alignment="Center" useFormulaeToCheckIfDraw="true" arrayAxisOrder="XYZ">
+            <offsetPosition x="0.3" y="-0.35" z="0" />
+            <scale x="1" y="1" z="1" />
+        </transform>
+        <layoutMesh>
+            <layout>LineIcon</layout>
+        </layoutMesh>
+        <variable key="$idx" value="2" />
+        <condition formulae="&amp;ElevatedTramStationEnhancedVisual.Formulas.LinesUtils;WillShowNthLine" />
+    </self>
+
+  </children>
+</WELayout>
